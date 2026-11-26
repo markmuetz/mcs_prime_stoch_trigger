@@ -36,6 +36,8 @@ shapely = "*"
 xarray = "*"
 xesmf = "*"
 loguru = "*"
+scikit-image = "*"   # simple-track (mcs_sahel_models tracking)
 
 [pypi-dependencies]
 remake = { path = "../remake", editable = true }
+simple-track = { path = "../simple-track-master", editable = true }
